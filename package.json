@@ -12,8 +12,8 @@
   "devDependencies": {
     "@antfu/eslint-config": "^6.2.0",
     "@types/node": "^24.10.1",
+    "@typescript/native-preview": "7.0.0-dev.20251208.1",
     "eslint": "^9.38.0",
-    "tsx": "^4.20.6",
-    "typescript": "^5.9.3"
+    "tsx": "^4.20.6"
   }
 }
